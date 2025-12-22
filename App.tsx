@@ -1,17 +1,16 @@
 import React from 'react';
-import Header from './components/Header.tsx';
-import Hero from './components/Hero.tsx';
-import PainPoints from './components/PainPoints.tsx';
-import Features from './components/Features.tsx';
-import HospitalNetwork from './components/HospitalNetwork.tsx';
-import Coverage from './components/Coverage.tsx';
-import Impact from './components/Impact.tsx';
-import Pricing from './components/Pricing.tsx';
-import HowItWorks from './components/HowItWorks.tsx';
-import Partners from './components/Partners.tsx';
-import Testimonials from './components/Testimonials.tsx';
-import Footer from './components/Footer.tsx';
-import FloatingControls from './components/FloatingControls.tsx';
+import Header from './components/Header';
+import Hero from './components/Hero';
+import PainPoints from './components/PainPoints';
+import Features from './components/Features';
+import HospitalNetwork from './components/HospitalNetwork';
+import Coverage from './components/Coverage';
+import Impact from './components/Impact';
+import Pricing from './components/Pricing';
+import HowItWorks from './components/HowItWorks';
+import Partners from './components/Partners';
+import Testimonials from './components/Testimonials';
+import Footer from './components/Footer';
 
 const App: React.FC = () => {
   return (
@@ -30,7 +29,6 @@ const App: React.FC = () => {
         <Testimonials />
       </main>
       <Footer />
-      <FloatingControls />
     </div>
   );
 };

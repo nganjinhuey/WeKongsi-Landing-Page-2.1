@@ -1,7 +1,7 @@
 import React from 'react';
-import Section from './Section.tsx';
-import Button from './Button.tsx';
-import { MEMBERSHIP_PLANS } from '../constants.tsx';
+import Section from './Section';
+import Button from './Button';
+import { MEMBERSHIP_PLANS } from '../constants';
 import { Check, X, Shield, Star, Crown, MessageCircle, ArrowRight, Info } from 'lucide-react';
 
 const Pricing: React.FC = () => {
@@ -10,12 +10,13 @@ const Pricing: React.FC = () => {
       document.getElementById('join-section')?.scrollIntoView({ behavior: 'smooth' });
   };
 
+  // Define significantly colored themes for membership cards
   const getCardStyle = (index: number, isHighlight: boolean) => {
-    if (index === 0) {
+    if (index === 0) { // Monthly - Blue
         return "border-blue-200 bg-blue-50 hover:bg-blue-100 hover:shadow-xl hover:-translate-y-1";
-    } else if (index === 1) {
+    } else if (index === 1) { // Quarterly - Teal
         return "border-teal-200 bg-teal-50 hover:bg-teal-100 hover:shadow-xl hover:-translate-y-1";
-    } else {
+    } else { // Yearly - Premium Light with Yellow Glow
         return "border-2 border-yellow-400 bg-white text-slate-900 shadow-2xl shadow-yellow-200/50 transform scale-105 z-10 hover:shadow-yellow-400/40 relative";
     }
   };
@@ -41,7 +42,9 @@ const Pricing: React.FC = () => {
         id="pricing" 
         className="bg-slate-100"
     >
-      <div className="mb-12">
+      
+      {/* 1. Membership Fee Section */}
+      <div className="mb-24">
           <div className="text-center mb-10">
             <h3 className="text-2xl font-bold text-brand-navy">1. Membership Fee</h3>
             <p className="text-slate-500">Choose a plan that fits your budget.</p>
@@ -81,6 +84,7 @@ const Pricing: React.FC = () => {
           </div>
       </div>
 
+      {/* 2. Sharing Account Payment Section */}
       <div>
           <div className="text-center mb-10">
             <h3 className="text-2xl font-bold text-brand-navy">2. Sharing Account Payment</h3>
@@ -88,6 +92,8 @@ const Pricing: React.FC = () => {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            
+            {/* Standard Package - Soft Blue */}
             <div className="bg-white rounded-3xl border border-blue-200 overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col group h-full">
                 <div className="p-8 bg-blue-50/80 border-b border-blue-100">
                     <div className="flex justify-between items-start mb-4">
@@ -133,6 +139,7 @@ const Pricing: React.FC = () => {
                 </div>
             </div>
 
+            {/* Deluxe Package - Changed to CYAN theme */}
             <div className="bg-white rounded-3xl border border-cyan-200 overflow-hidden shadow-xl hover:shadow-2xl hover:scale-[1.02] transition-all duration-300 flex flex-col group relative h-full">
                 <div className="p-8 bg-cyan-50/80 border-b border-cyan-200">
                     <div className="flex justify-between items-start mb-4">
@@ -177,9 +184,11 @@ const Pricing: React.FC = () => {
                     </ul>
                 </div>
             </div>
+
           </div>
 
-          <div className="mt-8 max-w-5xl mx-auto bg-white rounded-3xl p-8 md:p-10 border border-slate-200 shadow-sm flex flex-col md:flex-row items-center gap-10">
+          {/* New Explanation Block */}
+          <div className="mt-12 max-w-5xl mx-auto bg-white rounded-3xl p-8 md:p-10 border border-slate-200 shadow-sm flex flex-col md:flex-row items-center gap-10">
             <div className="flex-1">
                 <div className="flex items-center gap-3 mb-4">
                     <div className="bg-brand-surface-blue p-2 rounded-lg text-brand-blue">
@@ -203,7 +212,7 @@ const Pricing: React.FC = () => {
           </div>
       </div>
       
-      <div className="mt-8 text-center">
+      <div className="mt-16 text-center">
          <p className="text-slate-500 mb-4 font-medium">Not sure which plan is right for you?</p>
          <Button 
             className="rounded-full px-8 py-3 bg-teal-800 text-white shadow-lg hover:shadow-xl hover:bg-teal-700 transform transition-all duration-300 hover:-translate-y-1"
@@ -212,6 +221,7 @@ const Pricing: React.FC = () => {
             <ArrowRight className="w-5 h-5 mr-2" /> Start Your Protection Plan Now
          </Button>
       </div>
+
     </Section>
   );
 };

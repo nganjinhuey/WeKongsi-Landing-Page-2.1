@@ -3,16 +3,13 @@ import { MessageCircle, Globe } from 'lucide-react';
 
 const FloatingControls: React.FC = () => {
   const openWhatsApp = () => {
-    window.open('https://wa.me/60312345678', '_blank');
+    window.open('https://wa.me/60108768760', '_blank');
   };
 
   const switchLanguage = () => {
     // Placeholder logic for language switching
     console.log("Switching to Bahasa Malaysia");
     // In a real app, this might change the route or context
-    const url = new URL(window.location.href);
-    url.searchParams.set('lang', 'bm');
-    window.history.pushState({}, '', url);
   };
 
   return (
@@ -37,7 +34,7 @@ const FloatingControls: React.FC = () => {
             aria-label="Chat with us on WhatsApp"
         >
             <MessageCircle className="w-6 h-6 group-hover:scale-110 transition-transform duration-300" />
-            <span>Chat with us on WhatsApp</span>
+            <span>Chat with us</span>
         </button>
       </div>
     </>

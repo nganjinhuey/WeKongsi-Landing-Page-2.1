@@ -1,6 +1,11 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import App from './App';
+import App from './App.tsx';
+
+// Shim process.env for libraries like Recharts that expect it
+if (typeof window !== 'undefined') {
+  (window as any).process = { env: { NODE_ENV: 'production' } };
+}
 
 const rootElement = document.getElementById('root');
 if (!rootElement) {

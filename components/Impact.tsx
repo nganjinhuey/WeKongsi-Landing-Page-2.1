@@ -1,9 +1,9 @@
 import React from 'react';
-import Section from './Section';
-import { CHART_DATA } from '../constants';
+import Section from './Section.tsx';
+import { CHART_DATA } from '../constants.tsx';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 import { Coffee, Users, Activity, Building2, HeartHandshake } from 'lucide-react';
-import AnimatedCounter from './AnimatedCounter';
+import AnimatedCounter from './AnimatedCounter.tsx';
 
 const CustomTooltip = ({ active, payload, label }: any) => {
   if (active && payload && payload.length) {
@@ -29,8 +29,6 @@ const Impact: React.FC = () => {
         className="relative overflow-hidden bg-gradient-to-br from-indigo-50 via-blue-50 to-cyan-50"
         dark={false}
     >
-      
-      {/* Soft Background Blobs for mixed cool tones */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-0 left-0 w-full h-full opacity-40 mix-blend-multiply bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-purple-200 via-cyan-100 to-transparent"></div>
         <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-100 rounded-full blur-[80px] -translate-x-1/2 translate-y-1/2"></div>
@@ -38,8 +36,6 @@ const Impact: React.FC = () => {
       </div>
 
       <div className="relative z-10 max-w-4xl mx-auto flex flex-col gap-4 mb-6">
-        
-        {/* HIERARCHY LEVEL 1: Dominant Card (Total Members) - WHITE CARD */}
         <div className="bg-white rounded-3xl p-6 border border-slate-100 shadow-xl text-center flex flex-col items-center justify-center min-h-[200px] transform transition-transform hover:scale-[1.01] relative overflow-hidden group">
              <div className="absolute inset-0 bg-gradient-to-br from-white via-white to-blue-50 opacity-50 group-hover:opacity-100 transition-opacity"></div>
              <div className="relative z-10">
@@ -56,9 +52,7 @@ const Impact: React.FC = () => {
             </div>
         </div>
 
-        {/* HIERARCHY LEVEL 2: Compact Secondary Grid - WHITE CARDS */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-            {/* Total Shared */}
             <div className="bg-white rounded-2xl p-4 border border-slate-100 flex flex-col items-center text-center shadow-lg hover:shadow-xl transition-all">
                 <HeartHandshake className="w-5 h-5 text-teal-500 mb-2" />
                 <div className="text-xl md:text-2xl font-bold text-brand-navy leading-tight">
@@ -67,7 +61,6 @@ const Impact: React.FC = () => {
                 <div className="text-[10px] md:text-xs font-bold text-slate-400 uppercase mt-1 tracking-wide">Total Shared Amount</div>
             </div>
 
-            {/* Hospital Cases */}
             <div className="bg-white rounded-2xl p-4 border border-slate-100 flex flex-col items-center text-center shadow-lg hover:shadow-xl transition-all">
                 <Building2 className="w-5 h-5 text-blue-500 mb-2" />
                 <div className="text-xl md:text-2xl font-bold text-brand-navy leading-tight">
@@ -76,7 +69,6 @@ const Impact: React.FC = () => {
                 <div className="text-[10px] md:text-xs font-bold text-slate-400 uppercase mt-1 tracking-wide">Hospital Cases Approved</div>
             </div>
 
-            {/* Clinic Cases */}
             <div className="bg-white rounded-2xl p-4 border border-slate-100 flex flex-col items-center text-center shadow-lg hover:shadow-xl transition-all">
                 <Activity className="w-5 h-5 text-indigo-500 mb-2" />
                 <div className="text-xl md:text-2xl font-bold text-brand-navy leading-tight">
@@ -87,7 +79,6 @@ const Impact: React.FC = () => {
         </div>
       </div>
 
-      {/* Graph Section - Larger Card */}
       <div className="max-w-5xl mx-auto bg-white rounded-3xl p-6 md:p-8 shadow-xl border border-slate-100 relative overflow-hidden">
         <h3 className="text-xl md:text-2xl font-bold text-brand-navy mb-6 text-center">Average Monthly Sharing Fee (2025)</h3>
         
@@ -124,7 +115,6 @@ const Impact: React.FC = () => {
           </ResponsiveContainer>
         </div>
 
-        {/* Value Context Bubble - Rewritten */}
         <div className="mt-6 flex justify-center">
             <div className="bg-slate-50 border border-slate-100 rounded-full px-5 py-3 flex items-center space-x-3 shadow-sm hover:shadow-md transition-shadow">
                 <div className="bg-brand-navy p-1.5 rounded-full text-white">

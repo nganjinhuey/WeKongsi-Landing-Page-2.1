@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Globe, ChevronDown } from 'lucide-react';
-import Button from './Button';
+import Button from './Button.tsx';
 
 const Header: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -15,7 +15,6 @@ const Header: React.FC = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Close dropdown when clicking outside
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
       if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
@@ -44,10 +43,7 @@ const Header: React.FC = () => {
             </a>
           </div>
 
-          {/* Right Side: Language Switcher & Action Button */}
           <div className="flex items-center gap-3 md:gap-4">
-            
-            {/* Language Switcher Dropdown */}
             <div className="relative" ref={dropdownRef}>
                 <button 
                     onClick={() => setIsLangOpen(!isLangOpen)}
@@ -64,20 +60,19 @@ const Header: React.FC = () => {
                         <div className="px-4 py-2 text-xs font-bold text-slate-400 uppercase tracking-wider border-b border-white/10 mb-1">
                             Select Language
                         </div>
-                        <a href="/index.html" className="flex items-center px-4 py-2.5 text-sm text-white hover:bg-brand-blue transition-colors">
+                        <a href="#" className="flex items-center px-4 py-2.5 text-sm text-white hover:bg-brand-blue transition-colors">
                             <span className="mr-3 text-lg">🇬🇧</span> English
                         </a>
-                        <a href="/bm/index.html" className="flex items-center px-4 py-2.5 text-sm text-slate-200 hover:text-white hover:bg-brand-blue transition-colors">
+                        <a href="#" className="flex items-center px-4 py-2.5 text-sm text-slate-200 hover:text-white hover:bg-brand-blue transition-colors">
                             <span className="mr-3 text-lg">🇲🇾</span> Bahasa Malaysia
                         </a>
-                        <a href="/cn/index.html" className="flex items-center px-4 py-2.5 text-sm text-slate-200 hover:text-white hover:bg-brand-blue transition-colors">
+                        <a href="#" className="flex items-center px-4 py-2.5 text-sm text-slate-200 hover:text-white hover:bg-brand-blue transition-colors">
                             <span className="mr-3 text-lg">🇨🇳</span> Chinese
                         </a>
                     </div>
                 )}
             </div>
 
-            {/* CTA Button - Links to WhatsApp */}
             <Button size="sm" className="shadow-md" onClick={() => window.open('https://wa.me/60108768760', '_blank')}>
                 Join Now
             </Button>

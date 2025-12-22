@@ -21,7 +21,7 @@ import {
   Calendar, 
   Shield 
 } from 'lucide-react';
-import { ChartData, FeatureItem, Testimonial, PlanItem } from './types';
+import { ChartData, FeatureItem, Testimonial, PlanItem } from './types.ts';
 
 export const HERO_OBJECTIONS = [
   "It's too expensive",

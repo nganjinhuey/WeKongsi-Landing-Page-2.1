@@ -86,13 +86,13 @@ const PainPoints: React.FC = () => {
                 
                  {/* Radiant Multi-Layer Glow Effects - DIMMED OPACITY */}
                  
-                 {/* 1. Large Outer Aura (Slow Rotate) - Slowed to 20s */}
-                 <div className="absolute inset-[-50%] rounded-full animate-[spin_20s_linear_infinite] pointer-events-none opacity-30">
+                 {/* 1. Large Outer Aura (Slow Rotate) - Opacity reduced to 30 */}
+                 <div className="absolute inset-[-50%] rounded-full animate-[spin_10s_linear_infinite] pointer-events-none opacity-30">
                     <div className="w-full h-full rounded-full bg-[conic-gradient(from_0deg,transparent_0deg,theme(colors.teal.200)_120deg,transparent_240deg)] blur-[70px]"></div>
                  </div>
 
-                 {/* 2. Medium Brighter Shine (Reverse Rotate) - Slowed to 15s */}
-                 <div className="absolute inset-[-25%] rounded-full animate-[spin_15s_linear_infinite_reverse] pointer-events-none opacity-40">
+                 {/* 2. Medium Brighter Shine (Reverse Rotate) - Opacity reduced to 40 */}
+                 <div className="absolute inset-[-25%] rounded-full animate-[spin_5s_linear_infinite_reverse] pointer-events-none opacity-40">
                     <div className="w-full h-full rounded-full bg-gradient-to-tr from-transparent via-cyan-100 to-transparent blur-3xl"></div>
                  </div>
 
@@ -174,8 +174,8 @@ const PainPoints: React.FC = () => {
                         />
                     </g>
                     
-                    {/* Overlay Rotating Ring Shine - Brighter & Faster - DIMMED OPACITY - SLOWED to 8s */}
-                    <circle cx={center} cy={center} r={r} fill="none" stroke="url(#shineGradient)" strokeWidth={stroke} strokeDasharray={`${circ * 0.25} ${circ * 0.75}`} className="animate-[spin_8s_linear_infinite] origin-center opacity-40 mix-blend-overlay" />
+                    {/* Overlay Rotating Ring Shine - Brighter & Faster - DIMMED OPACITY */}
+                    <circle cx={center} cy={center} r={r} fill="none" stroke="url(#shineGradient)" strokeWidth={stroke} strokeDasharray={`${circ * 0.25} ${circ * 0.75}`} className="animate-[spin_3s_linear_infinite] origin-center opacity-40 mix-blend-overlay" />
 
                 </svg>
                 
